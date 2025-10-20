@@ -1,0 +1,33 @@
+{
+  "name": "tanstack-start-i18n-paraglide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy:dev": "pnpm build && wrangler deploy --config wrangler.jsonc --env dev",
+    "dev": "vite dev --port 3000",
+    "start": "node .output/server/index.mjs",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@tanstack/nitro-v2-vite-plugin": "^1.133.3",
+    "@tanstack/react-router": "^1.133.7",
+    "@tanstack/react-start": "^1.133.7",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.13.13",
+    "@inlang/paraglide-js": "2.4.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/node": "^22.18.8",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.1.14",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.8",
+    "vite-tsconfig-paths": "^5.1.4",
+    "wrangler": "^4.43.0"
+  }
+}

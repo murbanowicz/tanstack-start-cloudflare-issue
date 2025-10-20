@@ -1,0 +1,27 @@
+{
+  "name": "tanstack-start-i18n-paraglide",
+  "compatibility_date": "2025-09-02",
+  "compatibility_flags": [
+    "nodejs_compat_v2"
+  ],
+  "main": "./src/server.ts",
+  // "main": "@tanstack/react-start/server-entry",
+  "env": {
+    "dev": {
+      "name": "tanstack-start-i18n-paraglide-ssr",
+      "placement": {
+        "mode": "smart"
+      },
+      "observability": {
+        "enabled": true,
+        "head_sampling_rate": 1
+      },
+      "services": [
+        {
+          "binding": "WORKER_SELF_REFERENCE",
+          "service": "tanstack-start-i18n-paraglide-ssr"
+        }
+      ]
+    }
+  }
+}
